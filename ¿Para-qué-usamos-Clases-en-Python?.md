@@ -14,6 +14,8 @@ La sintaxis de una clase es la siguiente:
 
 ![](https://img.onl/08bdHi)
 
+# Ventajas y Desventajas
+
 ## Ventajas de las clases 
 
 * Reutilizacion de codigo: Te permiten organizar tu código en partes reusables, lo que te permite reutilizar tu código en lugar de duplicarlo, ahorrando tiempo. 
@@ -32,7 +34,7 @@ La sintaxis de una clase es la siguiente:
 
 * A veces su uso es innecesario, pudiendo suplirse con una función sencilla. 
 
- 
+# Mas información
 
 Para más información sobre las clases puedes consultar la documentación de python al respecto: 
 [Clases de Python](https://docs.python.org/es/3/tutorial/classes.html )
