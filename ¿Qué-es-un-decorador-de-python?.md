@@ -20,7 +20,8 @@ def saludo():
 
 print(saludo())
 ```
-Esto dará como resultado: Hola, mundo!
+Esto dará como resultado: 
+`Hola, mundo!`
 
 ## Más información
 Puedes aprender más sobre los decoradores [aqui.](https://python-intermedio.readthedocs.io/es/latest/decorators.html)
