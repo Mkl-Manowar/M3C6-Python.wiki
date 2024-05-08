@@ -1,5 +1,3 @@
-# Polimorfismo
-
 ## Que es?
 La palabra polimorfismo significa “muchas formas”. En programación, polimorfismo se refiere a poder usar funciones o métodos con el mismo nombre que pueden usarse en varios objetos o clases y que darán un resultado distinto. 
 
