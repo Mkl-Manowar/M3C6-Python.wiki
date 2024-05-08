@@ -6,7 +6,7 @@ Este método crea los atributos que deben tener los objetos de la clase y contie
 
 ## Syntaxis 
 
-Utilizamos dos caracteres de subrayado, la palabra init y seguidamente otros dos caracteres de subrayado:
+Utilizamos dos caracteres de barra baja, la palabra init y seguidamente otros dos caracteres de barra baja:
 
 ```
 
