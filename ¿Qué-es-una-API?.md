@@ -1,6 +1,6 @@
 ## Application Programming Interface
 
-Una API o Interfaz de Programación de Aplicaciones, sirve para intercambiar datos entre distintos tipos de software, automatizando procedimientos y desarrollando nuevas funcionalidades. 
+API quiere decir Application Programming Interface, que en español significa Interfaz de Programación de Aplicaciones. Sirve para intercambiar datos entre distintos tipos de software, automatizando procedimientos y desarrollando nuevas funcionalidades. 
 
 Una API sirve como puente que conecta varios tipos de software y además puede crearse en varios lenguajes de programación. 
 
